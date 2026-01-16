@@ -11,6 +11,10 @@ git clone https://github.com/MadDeCoDeR/BFA-Assets.git
 pushd BFA-Assets
 popd
 
+git clone -b classic https://github.com/MadDeCoDeR/BFA-Assets.git
+pushd BFA-Classic-Assets
+popd
+
 export sourcedir="$PWD/source"
 
 pushd source/vcpkg
@@ -36,6 +40,11 @@ cp -rfv ./source/base "$diststart/208200/dist/updatedbase"
 cp -rfv ./BFA-Assets/base/* "$diststart/208200/dist/updatedbase"
 cp -rfv ./BFA-Assets/base_BFG "$diststart/208200/dist/updatedbase"
 mkdir "$diststart/208200/dist/lib"
+cp "source/buildRetail/DoomBFA" "$diststart/2280/dist/DoomBFA"
+cp -rfv ./assets/classic-edition/* "$diststart/2280/dist/"
+cp -rfv ./source/base "$diststart/2280/dist/updatedbase"
+cp -rfv ./BFA-Classic-Assets/base/* "$diststart/2280/dist/updatedbase"
+mkdir "$diststart/2280/dist/lib"
 
 mkdir -p licenses
 licensepath="$PWD/licenses"

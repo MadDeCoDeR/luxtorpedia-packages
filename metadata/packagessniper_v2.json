@@ -457,6 +457,18 @@
                     "url": "https://github.com/Helion-Engine/Helion/releases/download/0.9.9.0/",
                     "file": "Helion-0.9.9.0-linux-x64_SelfContained.zip",
                     "cache_by_name": true
+                },
+                {
+                    "name": "classic-rbdoom-3-bfg",
+                    "url": "https://github.com/luxtorpeda-dev/packages/releases/download/classic-rbdoom-3-bfg-55/",
+                    "file": "classic-rbdoom-3-bfg-2280-55.tar.xz",
+                    "cache_by_name": true
+                },
+                {
+                    "name": "open-platform-v103",
+                    "url": "https://github.com/MadDeCoDeR/Open_Platform/releases/download/v1.0.3/",
+                    "file": "Open_Platform.with.Steam.zip",
+                    "cache_by_name": true
                 }
             ],
             "choices": [
@@ -1728,6 +1740,25 @@
                     "download": [
                         "gzdoom"
                     ]
+                },
+                {
+                    "name": "Doom BFA Classic Edition",
+                    "command": "./dbfa/run-classic-rbdoom-3-bfg.sh",
+                    "download": [
+                        "classic-rbdoom-3-bfg",
+                        "open-platform-v103"
+                    ],
+                    "download_config": [
+                        {
+                            "extract_location": "./dbfa",
+                            "download_name": "classic-rbdoom-3-bfg"
+                        },
+                        {
+                            "extract_location": "./dbfa/open-platform",
+                            "download_name": "open-platform-v103"
+                        }
+                    ],
+                    "engine_name": "Doom BFA"
                 }
             ],
             "cloudAvailable": true,
@@ -6543,7 +6574,7 @@
             ],
             "choices": [
                 {
-                    "name": "classic-rbdoom-3-bfg",
+                    "name": "Doom BFA",
                     "command": "./classic/run-classic-rbdoom-3-bfg.sh",
                     "download": [
                         "classic-rbdoom-3-bfg",
